@@ -1,4 +1,5 @@
 import json
+import time
 from pathlib import Path
 import requests
 from requests.adapters import HTTPAdapter
@@ -43,6 +44,7 @@ def fetch_uk_police_data(lat:float, lng:float, date:str)-> list[dict]:
     except requests.exceptions.RequestException as e:
         print(f"[Request exception] network cannot be connected:{e}")
     return []
+
 
 if __name__ == '__main__':
     LIVERPOOL_LAT = 53.4084
